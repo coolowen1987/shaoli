@@ -4,6 +4,8 @@ eyebrow:
 summary:
 ---
 
+# International Political Communication
+
 # Information Governance
 
 - Li, Yukun, Dongshu Liu, and Li Shao. 2025. “Propaganda with Subculture: A Resource for Internet Control in China.” Journal of Chinese Political Science 30: 449–73. doi:10.1007/s11366-024-09897-z. [\[Link\]](https://link.springer.com/article/10.1007/s11366-024-09897-z)
@@ -25,6 +27,8 @@ summary:
 
 
 # Policy Communication
+
+- Du, Juan, Rongbin Han, Dongshu Liu, and Li Shao. 2026. “When Do Narratives of Foreign Residents’ Participation Shape Citizens’ Willingness to Coproduce?” Journal of Asian Public Policy, November 17, 1–19. https://doi.org/10.1080/17516234.2026.2765337.
 
 - Shao, Li, and Meng U. Ieong. 2024. “Expert Opinion and Public Support of Genetically Modified Food Policy: Does Deficit Model Work in China?” Review of Policy Research 41(5): 837–53. doi:10.1111/ropr.12603. [\[Link\]](https://onlinelibrary.wiley.com/doi/abs/10.1111/ropr.12603)
 - Han, Rongbin, Juan Du, and Li Shao. 2023. “Opportunistic Bargaining: Negotiating Distribution in China.” The China Quarterly 253: 141–57. doi:10.1017/S0305741022001370. [\[Link\]](https://www.cambridge.org/core/journals/china-quarterly/article/opportunistic-bargaining-negotiating-distribution-in-china/F91ACE79F2A838D7C979B7612FEC89F3)
