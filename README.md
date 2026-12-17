@@ -32,6 +32,8 @@ The map appears above the bibliography on both research pages. Its editable file
 - Edit `themes.yaml` to rename a theme (`name` and `name_chn`), move a paper by its key, or set a theme’s `color`. Place each key in one theme’s `papers` list to set its position and color. Use `also` in other themes so their filters and paper cards show the additional memberships. Add `add: [[paper-key-a, paper-key-b]]` to connect two papers, or use `cut` with the same format to remove a connection. With `timeline: beside`, the two views share a row when both drawings and their gap fit. At narrower widths the timeline sits below the map.
 - Keep `layout: overlap` for overlapping circles. A paper appears where its themes intersect. Its primary theme sets its dot color and its row on the timeline.
 
+The horizontal timeline expands to fit its column. When space is tight, it labels every other year, counting back from the current year.
+
 Set up the generator once from the repository root.
 
 ```sh
