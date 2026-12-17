@@ -42,6 +42,9 @@
 .rmap-axis line { stroke: var(--rmap-line); }
 .rmap-axis .rmap-lane { font-size: 12.5px; font-weight: 600; text-anchor: end; dominant-baseline: middle; }
 .rmap-axis .rmap-year { font-size: 12px; fill: var(--rmap-muted); text-anchor: middle; }
+.rmap-axis .rmap-year-skipped:not(.rmap-year-active) { display: none; }
+.rmap-axis .rmap-year-active { font-weight: 700; }
+.rmap-axis .rmap-year-guide { stroke: #777; stroke-width: 1px; stroke-opacity: .7; vector-effect: non-scaling-stroke; }
 .rmap-axis .rmap-lane-top { text-anchor: middle; dominant-baseline: auto; font-size: 12.5px; }
 .rmap-axis .rmap-year-side { text-anchor: end; }
 /* pointing at a dot, or showing one theme, dims the rest */
