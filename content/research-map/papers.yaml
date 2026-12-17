@@ -1,0 +1,138 @@
+# Paper metadata comes from content/research.md.
+# Use a unique key and place it in exactly one theme in themes.yaml.
+# Optional fields include handle, summary, abstract, status, posted, and image.
+name: Li Shao
+papers:
+
+  - key: propaganda-subculture
+    title: "Propaganda with Subculture: A Resource for Internet Control in China"
+    authors: ["Yukun Li", "Dongshu Liu", "Li Shao"]
+    year: 2025
+    venue: "Journal of Chinese Political Science"
+    url: https://link.springer.com/article/10.1007/s11366-024-09897-z
+
+  - key: nationalist-propaganda
+    title: "Nationalist Propaganda and Support for War in an Authoritarian Context: Evidence from China"
+    authors: ["Dongshu Liu", "Li Shao"]
+    year: 2024
+    venue: "Journal of Peace Research"
+    url: https://academic.oup.com/jpr/article-abstract/61/6/985/8364840
+
+  - key: suppression-mobilization
+    title: "Suppression by Mobilization: How Information Control Strategies Contain Political Criticism in Autocracies"
+    authors: ["Li Shao", "Dongshu Liu", "Fangfei Wang"]
+    year: 2024
+    venue: "Political Research Quarterly"
+    url: https://journals.sagepub.com/doi/abs/10.1177/10659129241242040
+
+  - key: telling-our-own-story
+    title: "Telling Our Own Story: A Bibliometrics Analysis of Mainland China’s Influence on Chinese Politics Research, 2001–2020"
+    authors: ["Hui-Zhen Fu", "Li Shao"]
+    year: 2023
+    venue: "PS: Political Science & Politics"
+    url: https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/abs/telling-our-own-story-a-bibliometrics-analysis-of-mainland-chinas-influence-on-chinese-politics-research-20012020/2A643160F9616E453664A5545967F5EE
+
+  - key: scaling-information-control
+    title: "Scaling Authoritarian Information Control: How China Adjusts the Level of Online Censorship"
+    authors: ["Rongbin Han", "Li Shao"]
+    year: 2022
+    venue: "Political Research Quarterly"
+    url: https://journals.sagepub.com/doi/abs/10.1177/10659129211064536
+
+  - key: road-to-cynicism
+    title: "The Road to Cynicism: The Political Consequences of Online Satire Exposure in China"
+    authors: ["Li Shao", "Dongshu Liu"]
+    year: 2019
+    venue: "Political Studies"
+    url: https://journals.sagepub.com/doi/abs/10.1177/0032321718791373
+
+  - key: dilemma-of-criticism
+    title: "The Dilemma of Criticism: Disentangling The Determinants of Media Censorship in China"
+    authors: ["Li Shao"]
+    year: 2018
+    venue: "Journal of East Asian Studies"
+    url: https://www.cambridge.org/core/journals/journal-of-east-asian-studies/article/dilemma-of-criticism-disentangling-thedeterminants-of-media-censorship-inchina/033F58546D286E1302BE2AAAD6CFC090
+
+  - key: foreign-residents-coproduction
+    title: "When Do Narratives of Foreign Residents’ Participation Shape Citizens’ Willingness to Coproduce?"
+    authors: ["Juan Du", "Rongbin Han", "Dongshu Liu", "Li Shao"]
+    year: 2026
+    venue: "Journal of Asian Public Policy"
+    url: https://doi.org/10.1080/17516234.2026.2765337
+
+  - key: public-policy-communication-digital-age
+    title: "数字时代公共政策传播 [Public Policy Communication in the Digital Age]"
+    handle: "数字时代公共政策传播"
+    authors: ["邵立", "沈永东"]
+    year: 2026
+    venue: "杭州: 浙江大学出版社"
+
+  - key: gm-food-policy
+    title: "Expert Opinion and Public Support of Genetically Modified Food Policy: Does Deficit Model Work in China?"
+    authors: ["Li Shao", "Meng U. Ieong"]
+    year: 2024
+    venue: "Review of Policy Research"
+    url: https://onlinelibrary.wiley.com/doi/abs/10.1111/ropr.12603
+
+  - key: opportunistic-bargaining
+    title: "Opportunistic Bargaining: Negotiating Distribution in China"
+    authors: ["Rongbin Han", "Juan Du", "Li Shao"]
+    year: 2023
+    venue: "The China Quarterly"
+    url: https://www.cambridge.org/core/journals/china-quarterly/article/opportunistic-bargaining-negotiating-distribution-in-china/F91ACE79F2A838D7C979B7612FEC89F3
+
+  - key: attitudes-towards-experts
+    title: "Public Attitudes towards Experts in China"
+    authors: ["Li Shao", "Meng U. Ieong"]
+    year: 2022
+    venue: "Journal of Asian Public Policy"
+    url: https://www.tandfonline.com/doi/abs/10.1080/17516234.2022.2123699
+
+  - key: mental-models-risk-communication
+    title: "心智模型视角下风险认知差距的探寻与弥合——基于邻避项目风险沟通的实证研究 [Identifying and Bridging Gaps in Risk Perception from a Mental Models Perspective: An Empirical Study of Risk Communication for NIMBY Projects]"
+    handle: "心智模型与风险沟通"
+    authors: ["黄河", "王芳菲", "邵立"]
+    year: 2020
+    venue: "新闻与传播研究 27(09): 43–63, 126–127"
+
+  - key: propaganda-opinion-leaders
+    title: "How Propaganda Moderates the Influence of Opinion Leaders on Social Media in China"
+    authors: ["He Huang", "Fangfei Wang", "Li Shao"]
+    year: 2018
+    venue: "International Journal of Communication"
+    url: https://ijoc.org/index.php/ijoc/article/view/8129
+
+  - key: new-media-government-image
+    title: "公众新媒体接触行为对政府形象构建的影响——基于北京市居民的网络调查分析 [How Public Exposure to New Media Shapes the Government’s Image: Evidence from an Online Survey of Beijing Residents]"
+    handle: "新媒体接触与政府形象"
+    authors: ["黄河", "王芳菲", "邵立"]
+    year: 2017
+    venue: "国际新闻界 (05): 110–128"
+
+  - key: immigrant-assimilation
+    title: "How Language Usage Shapes the Public Acceptance of Immigrant Assimilation: The Case of China"
+    authors: ["Yishan Jin", "Li Shao", "Xirui Zhang"]
+    year: 2025
+    venue: "Politics, Groups, and Identities"
+    url: https://www.tandfonline.com/doi/abs/10.1080/21565503.2024.2328583
+
+  - key: immigration-stereotypes
+    title: "Racial and Gender Stereotypes in Immigration Attitudes: Evidence from China"
+    authors: ["Li Shao", "Juan Du", "Rongbin Han", "Dongshu Liu"]
+    year: 2023
+    venue: "Journal of Ethnic and Migration Studies"
+    url: https://www.tandfonline.com/doi/abs/10.1080/1369183X.2023.2165485
+
+  - key: marriage-demand
+    title: "How Does Marriage Demand Stimulate Support for Immigration in Asia?"
+    authors: ["Li Shao", "Juan Du", "Rongbin Han", "Dongshu Liu"]
+    year: 2023
+    venue: "Journal of Ethnic and Migration Studies"
+    url: https://www.tandfonline.com/doi/abs/10.1080/1369183X.2021.1971959
+
+  - key: international-expansion
+    title: "Public Opinion Backlash Against China’s International Expansion"
+    authors: ["Dongshu Liu", "Li Shao"]
+    year: 2022
+    venue: "Journal of Contemporary China"
+    url: https://www.tandfonline.com/doi/abs/10.1080/10670564.2021.1966896

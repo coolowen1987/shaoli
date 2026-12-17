@@ -1,0 +1,58 @@
+# List each paper under papers once. Use also for additional theme memberships.
+# Rename name and name_chn to update the labels on both sites.
+# The palette uses deep blue, teal, ochre, and plum against the site's warm background.
+layout: overlap
+timeline: beside
+themes:
+  - name: Information Governance
+    name_chn: 信息治理
+    color: "#244b75"
+    papers:
+      - propaganda-subculture
+      - suppression-mobilization
+      - scaling-information-control
+      - road-to-cynicism
+      - dilemma-of-criticism
+    also:
+      - nationalist-propaganda
+      - telling-our-own-story
+
+  - name: Policy Communication
+    name_chn: 政策传播
+    color: "#176a61"
+    papers:
+      - foreign-residents-coproduction
+      - public-policy-communication-digital-age
+      - gm-food-policy
+      - opportunistic-bargaining
+      - attitudes-towards-experts
+      - mental-models-risk-communication
+      - propaganda-opinion-leaders
+      - new-media-government-image
+    also:
+      - immigrant-assimilation
+      - immigration-stereotypes
+      - marriage-demand
+      - international-expansion
+      - suppression-mobilization
+      - propaganda-subculture
+
+  - name: Migration Policy
+    name_chn: 移民政策
+    color: "#8b5b1b"
+    papers:
+      - immigrant-assimilation
+      - immigration-stereotypes
+      - marriage-demand
+      - international-expansion
+    also:
+      - foreign-residents-coproduction
+
+  - name: International Political Communication
+    name_chn: 国际政治传播
+    color: "#833e67"
+    papers:
+      - nationalist-propaganda
+      - telling-our-own-story
+    also:
+      - suppression-mobilization

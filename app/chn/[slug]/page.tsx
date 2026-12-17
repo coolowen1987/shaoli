@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MarkdownContent } from "../../components/MarkdownContent";
+import { ResearchMap } from "../../components/ResearchMap";
 import { getMarkdownPage, getSiteDetails, pageSlugs, type PageSlug } from "../../../lib/content";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -52,6 +53,7 @@ export default async function ChineseContentPage({ params }: PageProps) {
           {page.summary ? <p className="content-page-summary">{page.summary}</p> : null}
 
           <div className="content-page-body">
+            {slug === "research" ? <ResearchMap locale="chn" /> : null}
             <MarkdownContent page={page} />
           </div>
 

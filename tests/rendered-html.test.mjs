@@ -138,6 +138,58 @@ test("keeps publication entries unchanged in the Chinese research Markdown", asy
   assert.deepEqual(publicationLines(chineseResearch), publicationLines(englishResearch));
 });
 
+test("places the complete research map above both publication lists", async () => {
+  const [englishPage, chinesePage, bibliography, englishMap, chineseMap] = await Promise.all([
+    renderedHtml("research"),
+    renderedHtml("chn/research"),
+    readFile(new URL("../content/research.md", import.meta.url), "utf8"),
+    readFile(new URL("../lib/research-map/en.json", import.meta.url), "utf8").then(JSON.parse),
+    readFile(new URL("../lib/research-map/chn.json", import.meta.url), "utf8").then(JSON.parse),
+  ]);
+
+  for (const [page, heading] of [[englishPage, "Research map"], [chinesePage, "研究图谱"]]) {
+    assert.ok(page.includes('<h2 id="research-map-title">' + heading + "</h2>"));
+    assert.ok(page.indexOf('class="research-map"') < page.indexOf('class="markdown-body"'));
+  }
+
+  const publicationTitles = [...bibliography.matchAll(/^- .*? (?:“(.+?)”|\*([^*]+)\*\.?) /gm)]
+    .map(([, article, book]) => (article ?? book).replace(/\.$/, ""));
+  assert.deepEqual(englishMap.papers.map((paper) => paper.t).sort(), publicationTitles.sort());
+  assert.deepEqual(chineseMap.papers, englishMap.papers);
+  assert.deepEqual(chineseMap.links, englishMap.links);
+  const themeColors = englishMap.themes.map(({ color }) => color.toLowerCase());
+  assert.equal(new Set(themeColors).size, englishMap.themes.length);
+  assert.deepEqual(chineseMap.themes.map(({ color }) => color.toLowerCase()), themeColors);
+  for (const [index] of englishMap.themes.entries()) {
+    assert.ok(englishMap.papers.some((paper) => paper.th === index));
+  }
+  for (const paper of englishMap.papers) {
+    if (paper.ts) {
+      assert.ok(paper.ts.includes(paper.th));
+      assert.ok(paper.ts.every((index) => englishMap.themes[index]));
+    }
+  }
+
+  const policySection = bibliography.split("# Policy Communication\n")[1].split("\n# ")[0];
+  const policyYears = [...policySection.matchAll(/^- .*?\. (\d{4})\. /gm)].map((match) => Number(match[1]));
+  assert.deepEqual(policyYears, policyYears.toSorted((a, b) => b - a));
+
+  for (const map of [englishMap, chineseMap]) {
+    assert.equal(map.style, "overlap");
+    for (const layout of [map.layouts.wide, map.layouts.tall, map.layouts.beside.map]) {
+      assert.equal(layout.halos.length, map.themes.length);
+      assert.equal(layout.map.length, map.papers.length);
+      for (const [index, [x, y]] of layout.map.entries()) {
+        const paper = map.papers[index];
+        const circles = layout.halos.flatMap((halo, theme) =>
+          Math.hypot(halo.x - x, halo.y - y) < halo.r ? [theme] : []
+        );
+        assert.deepEqual(circles, paper.ts ?? [paper.th], paper.t);
+      }
+    }
+  }
+});
+
 test("keeps all page content in editable Markdown files", async () => {
   const names = [
     "site",
