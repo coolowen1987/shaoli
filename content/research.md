@@ -47,7 +47,7 @@ summary:
 - Jin, Yishan, Li Shao, and Xirui Zhang. 2025. “How Language Usage Shapes the Public Acceptance of Immigrant Assimilation: The Case of China.” Politics, Groups, and Identities 13(1): 199–219. doi:10.1080/21565503.2024.2328583. [\[Link\]](https://www.tandfonline.com/doi/abs/10.1080/21565503.2024.2328583)
 - Shao, Li, Juan Du, Rongbin Han, and Dongshu Liu. 2023. “Racial and Gender Stereotypes in Immigration Attitudes: Evidence from China.” Journal of Ethnic and Migration Studies 49(9): 2391–2415. [\[Link\]](https://www.tandfonline.com/doi/abs/10.1080/1369183X.2023.2165485)
 - Shao, Li, Juan Du, Rongbin Han, and Dongshu Liu. 2023. “How Does Marriage Demand Stimulate Support for Immigration in Asia?” Journal of Ethnic and Migration Studies 49(5): 1311–30. doi:10.1080/1369183X.2021.1971959. [\[Link\]](https://www.tandfonline.com/doi/abs/10.1080/1369183X.2021.1971959)
-- Liu, Dongshu, and Li Shao. 2022. “Public Opinion Backlash Against China’s International Expansion.” Journal of Contemporary China 1(135): 366–82. [\[Link\]](https://www.tandfonline.com/doi/abs/10.1080/10670564.2021.1966896)
+- Liu, Dongshu, and Li Shao. 2022. “Public Opinion Backlash Against China’s International Expansion.” Journal of Contemporary China 31 (135): 366–82. [\[Link\]](https://www.tandfonline.com/doi/abs/10.1080/10670564.2021.1966896)
 
 
 
